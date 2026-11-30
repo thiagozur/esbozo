@@ -32,7 +32,6 @@ src/io/      archivos de proyecto (.sbz), exportación a Markdown, herramientas 
 src/ui/      ventana principal, widgets de bloques, asistentes, tema visual, fondo, sonidos, diálogos nativos
 resources/   tipografías (y sus licencias), sonidos, ícono, plantilla de recursos de Windows
 docs/        guía de usuario
-installer/   script de Inno Setup
 ```
 
 ## Características que se pueden modificar
