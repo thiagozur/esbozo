@@ -2,3 +2,7 @@ build/
 .vscode/
 test_assets/
 saves/
+installer/
+dist/
+icon_ps/
+GitHub_releases/

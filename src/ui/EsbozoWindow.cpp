@@ -10,8 +10,6 @@
 #include <QFileInfo>
 #include <QHash>
 #include <QKeyEvent>
-#include <QMessageBox>
-#include <QPushButton>
 #include <QSettings>
 #include <QLabel>
 #include <QScrollArea>
@@ -36,6 +34,7 @@
 #include "ui/Backdrop.hpp"
 #include "ui/BlockWidgets.hpp"
 #include "ui/Dialogs.hpp"
+#include "ui/NativeDialogs.hpp"
 #include "ui/Sounds.hpp"
 #include "ui/Theme.hpp"
 
@@ -354,20 +353,16 @@ void EsbozoWindow::setUnsavedPrompt (std::function<UnsavedChoice()> prompt) {
 
 UnsavedChoice EsbozoWindow::askUnsavedChoice() {
     const QString name = m_currentFilePath.isEmpty() ? QString ("Nuevo Proyecto") : QFileInfo (m_currentFilePath).fileName();
+    const QString text = QString::fromUtf8 ("Hay cambios sin guardar en «%1».\n\n¿Querés guardarlos antes de continuar?").arg (name);
 
-    QMessageBox box (QMessageBox::Warning, "Esbozo", "Hay cambios sin guardar", QMessageBox::NoButton, this);
-    box.setInformativeText (QString::fromUtf8 ("¿Querés guardar los cambios en «%1» antes de continuar?").arg (name));
-    QPushButton* save = box.addButton ("Guardar", QMessageBox::AcceptRole);
-    QPushButton* discard = box.addButton ("No guardar", QMessageBox::DestructiveRole);
-    QPushButton* cancel = box.addButton ("Cancelar", QMessageBox::RejectRole);
-    box.setDefaultButton (save);
-    box.setEscapeButton (cancel);
-    box.exec();
-
-    if (box.clickedButton() == save)
-        return UnsavedChoice::Save;
-    if (box.clickedButton() == discard)
-        return UnsavedChoice::Discard;
+    switch (NativeDialogs::askYesNoCancel (this, "Esbozo", text)) {
+        case NativeDialogs::Answer::Yes:
+            return UnsavedChoice::Save;
+        case NativeDialogs::Answer::No:
+            return UnsavedChoice::Discard;
+        case NativeDialogs::Answer::Cancel:
+            break;
+    }
     return UnsavedChoice::Cancel;
 }
 

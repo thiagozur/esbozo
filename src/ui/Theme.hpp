@@ -291,7 +291,8 @@ inline void loadBundledFonts() {
 
     const char* files[] = {
         "TitilliumWeb-Regular.ttf", "TitilliumWeb-Italic.ttf", "TitilliumWeb-Bold.ttf", "TitilliumWeb-BoldItalic.ttf",
-        "ChakraPetch-Regular.ttf"
+        "ChakraPetch-Regular.ttf",
+        "Vollkorn-Regular.ttf", "Vollkorn-Italic.ttf", "Vollkorn-Bold.ttf", "Vollkorn-BoldItalic.ttf"
     };
     bool textFont = false, labelFont = false;
     for (const char* file : files) {

@@ -1,0 +1,48 @@
+ESBOZO - THIRD-PARTY NOTICES
+============================
+
+Esbozo
+  Copyright (C) Thiago Zurschmitten. (MIT License)
+
+This application includes the following third-party software and fonts.
+
+
+QT
+--
+Esbozo uses the Qt toolkit (https://www.qt.io), Copyright (C) The Qt Company Ltd.
+and other contributors, under the terms of the GNU Lesser General Public
+License version 3 (LGPLv3).
+
+Qt is used as dynamically linked libraries (the Qt*.dll files and the plugin
+folders that come with Esbozo). You may replace them with your own build of the
+same Qt version.
+
+The source code of Qt is available from https://download.qt.io/official_releases/qt/
+The text of the license is available at https://www.gnu.org/licenses/lgpl-3.0.html
+(a copy is included in the "licenses" folder when it is shipped with the
+installer).
+
+
+FONTS (SIL Open Font License 1.1)
+---------------------------------
+The fonts below are embedded in the application and are licensed under the
+SIL Open Font License, Version 1.1. The full license text of each one is in the
+"licenses" folder.
+
+  Titillium Web
+    Copyright (c) 2009-2011 by Accademia di Belle Arti di Urbino and students
+    of MA course of Visual design. Used for the text of the interface.
+
+  Chakra Petch
+    Copyright 2018 The Chakra Petch Project Authors.
+    Used for labels.
+
+  Vollkorn
+    Copyright 2017 The Vollkorn Project Authors
+    (https://github.com/FAlthausen/Vollkorn-Typeface)
+    Used for the text of exported PDF documents.
+
+
+SOUNDS
+------
+The sound effects are original work by Thiago Zurschmitten.
