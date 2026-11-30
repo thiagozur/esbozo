@@ -5,6 +5,10 @@
         <file>fonts/TitilliumWeb-Bold.ttf</file>
         <file>fonts/TitilliumWeb-BoldItalic.ttf</file>
         <file>fonts/ChakraPetch-Regular.ttf</file>
+        <file>fonts/Vollkorn-Regular.ttf</file>
+        <file>fonts/Vollkorn-Italic.ttf</file>
+        <file>fonts/Vollkorn-Bold.ttf</file>
+        <file>fonts/Vollkorn-BoldItalic.ttf</file>
         <file>sounds/block_created.wav</file>
         <file>sounds/block_deleted.wav</file>
         <file>sounds/change_focus.wav</file>
