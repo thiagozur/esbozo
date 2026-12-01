@@ -11,19 +11,6 @@ Documentación de usuario: [docs/guia.md](docs/guia.md)
 - Visual Studio 2022 Build Tools (MSVC).
 - CMake 3.16 o superior.
 
-## Compilación
-
-La ubicación por defecto de Qt está configurada en el inicio de `CMakeLists.txt`. Para cambiarla sin modificar el archivo se puede usar:
-
-```bash
-cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_PREFIX_PATH=E:/E/Qt/6.12.0/msvc2022_64
-cmake --build build --config Debug
-```
-
-En VS Code, con la extensión CMake Tools, seleccioná el kit "Visual Studio Community 2022 Release - amd64" y la variante Debug o Release antes de compilar.
-
-Si no se encuentra Qt Multimedia, CMake muestra el mensaje "Failed to find optional Qt component" y el programa se compila sin sonido. En ese caso, `Ctrl+M` informa que los sonidos no están disponibles.
-
 ## Estructura del proyecto
 
 ```text
